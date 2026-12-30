@@ -1,1 +1,1 @@
-Sitemap: https://zhuweiqin.github.io/mic-lab-website/sitemap.xml
+Sitemap: https://sfsu-miclab.org/sitemap.xml
