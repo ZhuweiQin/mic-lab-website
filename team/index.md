@@ -3,6 +3,8 @@ title: Team
 nav:
   order: 3
   tooltip: Lab director, students and alumni
+redirect_from:
+  - /people/
 ---
 
 # {% include icon.html icon="fa-solid fa-users" %}Team

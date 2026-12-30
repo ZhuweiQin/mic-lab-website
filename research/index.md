@@ -3,6 +3,9 @@ title: Research
 nav:
   order: 1
   tooltip: Research directions and publications
+redirect_from:
+  - /publication/
+  - /teaching/
 ---
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
