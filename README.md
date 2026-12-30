@@ -1,4 +1,4 @@
-Visit **[zhuweiqin.github.io/mic-lab-website](https://zhuweiqin.github.io/mic-lab-website)** 🚀
+Visit **[sfsu-miclab.org](https://sfsu-miclab.org)** 🚀
 
 # MIC Lab Website (preview)
 
